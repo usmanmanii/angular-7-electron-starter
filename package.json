@@ -1,15 +1,15 @@
 {
   "name": "demo-app",
   "version": "0.0.0",
-  "main":"main.js",
+  "main": "main.js",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "electron":"ng build && electron ."
+    "electron": "ng build && electron ."
   },
   "private": true,
   "dependencies": {
